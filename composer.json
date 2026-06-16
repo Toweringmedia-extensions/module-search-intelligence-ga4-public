@@ -1,0 +1,20 @@
+{
+  "name": "toweringmedia/module-search-intelligence-ga4",
+  "description": "Bring Google Analytics 4 landing-page performance into your Magento SEO workflow. The GA4 Connector normalizes session, engagement, and conversion data into Core-ready signals \u2014 starting with a safe offline paste preview that requires no live API credentials.",
+  "type": "magento2-module",
+  "homepage": "https://toweringmedia.com/search-intelligence-ga4-connector",
+  "license": "proprietary",
+  "require": {
+    "php": ">=8.1",
+    "magento/framework": ">=103.0"
+  },
+  "support": {
+    "docs": "https://toweringmedia.com/search-intelligence-ga4-connector",
+    "source": "https://github.com/Toweringmedia-extensions/module-search-intelligence-ga4"
+  },
+  "autoload": {
+    "files": [
+      "registration.php"
+    ]
+  }
+}
